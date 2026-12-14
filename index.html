@@ -1,0 +1,21 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Счёт QR</title>
+<link rel="stylesheet" href="./style.css">
+<header><div class="bar"><strong><svg width="35" height="35" viewBox="0 0 36 36"><rect width="36" height="36" rx="10" fill="#2558ed"/><path stroke="white" fill="none" stroke-width="3" d="M8 8h7v7H8zM21 8h7v7h-7zM8 21h7v7H8zM20 21h5v5h5M21 26v4M28 19v3"/></svg>Счёт QR</strong><small><i></i>В вашем браузере</small></div></header>
+<main><section id="start">
+<h1>QR-код для оплаты счёта</h1>
+<p>Загрузите счёт, проверьте реквизиты и скачайте PDF с QR-кодом.</p>
+<div id="drop">
+<svg width="156" height="132" viewBox="0 0 156 132" fill="none" aria-hidden="true">
+<g transform="rotate(-11 75 68)"><rect x="34" y="12" width="82" height="106" rx="9" fill="#dbe6ff" stroke="#90affd"/><rect x="40" y="9" width="82" height="106" rx="9" fill="white" stroke="#8ba9fb" stroke-width="1.6"/><path stroke="#b3c9ff" stroke-width="5" stroke-linecap="round" d="M55 48h50M55 60h34M55 72h20M55 94h12"/><path stroke="#285af4" stroke-width="6" stroke-linecap="round" d="M55 30h25"/></g>
+<g transform="rotate(8 105 85)"><rect x="73" y="55" width="66" height="66" rx="13" fill="#2558ed" stroke="white" stroke-width="4"/><path stroke="white" stroke-width="4" d="M87 69h14v14H87zM111 69h14v14h-14zM87 93h14v14H87zM109 93h9v7h8M111 99v9M118 106h8M125 90v5"/></g>
+<path fill="#6794ff" d="M131 12l3 9 9 3-9 3-3 9-3-9-9-3 9-3zM16 66l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></svg>
+<h2>Перетащите счёт сюда</h2><span>Один PDF до 20 МБ, до 30 страниц</span>
+<button id="choose">Выбрать PDF</button><input id="file" type="file" accept=".pdf,application/pdf" hidden></div>
+<button class="link" id="demo">Попробовать на примере</button>
+</section>
+<section id="editor" hidden><div class="bar"><strong id="filename"></strong><button class="link" id="reset">Другой счёт</button></div>
+<div class="columns"><div class="paper"><div class="bar"><button id="prev">Назад</button><span id="counter"></span><button id="next">Далее</button></div><div class="view"><img id="image" alt="Страница счёта" title="Нажмите для увеличения"></div></div>
+<form><h2>Проверьте реквизиты</h2><span id="hint"></span><div id="fields"></div>
+<button id="save">Скачать PDF с QR-кодом</button><div id="status" role="status"></div></form></div></section>
+<p id="error" role="alert"></p><footer>Обработка на этом устройстве · Файлы не отправляются в облако</footer></main>
+<script type="module" src="./main.js"></script></html>
