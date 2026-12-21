@@ -29,3 +29,16 @@ body:has(dialog[open]){overflow:hidden}
  #widthQR{margin:7px 0}#feedback{margin-top:5px;min-height:2.8em;font-size:13px}
  #autoQR{padding:9px 3px}#closePlacement{padding:0 6px}
 }
+.topActions,#install{display:flex;align-items:center;gap:18px}
+#install{background:#edf3ff;color:#214ed4;gap:8px;font-size:14px;padding:12px 15px}
+#installGuide{width:min(510px,94vw);max-width:96vw;max-height:92dvh;border:0;border-radius:20px;color:inherit;padding:24px}
+#installGuide::backdrop{background:#09163299}
+#installGuide h2{margin:0}#dismissInstall{font-size:26px;padding:4px 8px}
+#installGuide p,#installGuide li{font-size:15px;line-height:1.45;margin:12px 0}
+#installGuide ol{padding-left:22px;margin:18px 0}
+#installGuide small{font-size:13px;line-height:1.45}
+#archive{display:block;text-align:center;padding:15px 6px;border-radius:12px;color:white;background:#2558ed;font-weight:600;text-decoration:none;margin:17px 0 9px}
+#targetBrowser,.address{width:100%;margin-top:8px;border-radius:9px;border:1px solid #d5dff2;padding:10px;font-size:14px;color:inherit;background:white}
+.address{background:#f4f7fc;flex-wrap:wrap;gap:5px}
+#copyAddress{padding:3px;font-size:14px}
+@media(max-width:720px){.topActions small{display:none}#install{font-size:13px;padding:10px;gap:5px}#installGuide{padding:16px}#installGuide h2{font-size:19px}}

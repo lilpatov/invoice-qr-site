@@ -1,7 +1,8 @@
 <!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Счёт QR</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Crect%20width%3D%2216%22%20height%3D%2216%22%20rx%3D%224%22%20fill%3D%22%232558ed%22%2F%3E%3Cpath%20fill%3D%22white%22%20fill-rule%3D%22evenodd%22%20d%3D%22M3%203h4v4H3zM4%204v2h2V4zM9%203h4v4H9zM10%204v2h2V4zM3%209h4v4H3zM4%2010v2h2v-2zM9%209h3v2h2v2h-3v-2H9zM9%2012h1v2H9z%22%2F%3E%3C%2Fsvg%3E">
-<link rel="stylesheet" href="./style.css?v=placement1">
-<header><div class="bar"><strong><svg width="35" height="35" viewBox="0 0 36 36"><rect width="36" height="36" rx="10" fill="#2558ed"/><path stroke="white" fill="none" stroke-width="3" d="M8 8h7v7H8zM21 8h7v7h-7zM8 21h7v7H8zM20 21h5v5h5M21 26v4M28 19v3"/></svg>Счёт QR</strong><small><i></i>В вашем браузере</small></div></header>
+<link rel="stylesheet" href="./style.css?v=extension1">
+<header><div class="bar"><strong><svg width="35" height="35" viewBox="0 0 36 36"><rect width="36" height="36" rx="10" fill="#2558ed"/><path stroke="white" fill="none" stroke-width="3" d="M8 8h7v7H8zM21 8h7v7h-7zM8 21h7v7H8zM20 21h5v5h5M21 26v4M28 19v3"/></svg>Счёт QR</strong><div class="topActions"><small><i></i>В вашем браузере</small>
+<!--web--><button id="install" aria-haspopup="dialog"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 5h5a3 3 0 1 1 5 0h4v5a3 3 0 1 1 0 5v5h-5a3 3 0 1 0-5 0H4v-5a3 3 0 1 0 0-5V5Z"/></svg>Установить расширение</button><!--/web--></div></div></header>
 <main><section id="start">
 <h1>QR-код для оплаты счёта</h1>
 <p>Загрузите счёт, проверьте реквизиты и скачайте счёт с QR-кодом или отдельный PNG.</p>
@@ -34,4 +35,19 @@
 </div>
 <div id="workspace"><div id="sheet"><img id="basePage" alt="Первая страница счёта" draggable="false"><div id="stamp" tabindex="0" aria-label="QR-код. Перемещайте стрелками"><div id="grip" aria-hidden="true"></div></div></div></div>
 </dialog>
-<script type="module" src="./main.js?v=placement1"></script></html>
+<!--web--><dialog id="installGuide" aria-labelledby="installTitle">
+<div class="bar"><h2 id="installTitle">Расширение «Счёт QR»</h2><button class="link" id="dismissInstall" aria-label="Закрыть">×</button></div>
+<p>Откройте PDF и нажмите на значок «Счёт QR». Для обычного одностраничного счёта с распознанными реквизитами скачивание начнётся автоматически. Для скана сначала проверьте поля.</p>
+<a id="archive" href="./invoice-qr-extension.zip" download>Скачать расширение в ZIP</a>
+<small>Версия 1.0.0 · Для компьютера · Установка вручную</small>
+<ol>
+<li>Распакуйте ZIP и переместите папку «Invoice QR» в удобное место. После установки её нельзя перемещать или удалять.</li>
+<li>Выберите браузер и вставьте адрес в новую вкладку.
+<select id="targetBrowser" aria-label="Браузер"><option value="chrome://extensions/">Comet или Google Chrome</option><option value="browser://extensions/">Яндекс Браузер</option><option value="edge://extensions/">Microsoft Edge</option></select>
+<div class="bar address"><code id="address">chrome://extensions/</code><button class="link" id="copyAddress">Копировать</button></div></li>
+<li>Включите «Режим разработчика», нажмите «Загрузить распакованное расширение» и выберите папку с файлом <code>manifest.json</code>.</li>
+<li>Закрепите «Счёт QR» на панели расширений. Можно также нажать правой кнопкой на ссылку и выбрать «Добавить QR к счёту».</li>
+</ol>
+<small>Используйте только доверенную сборку. Для обновления скачайте новый архив и замените файлы в папке расширения.</small>
+</dialog><!--/web-->
+<script type="module" src="./main.js?v=extension1"></script></html>
