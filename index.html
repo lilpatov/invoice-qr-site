@@ -38,16 +38,16 @@
 <!--web--><dialog id="installGuide" aria-labelledby="installTitle">
 <div class="bar"><h2 id="installTitle">Расширение «Счёт QR»</h2><button class="link" id="dismissInstall" aria-label="Закрыть">×</button></div>
 <p>Откройте PDF и нажмите на значок «Счёт QR». Для обычного одностраничного счёта с распознанными реквизитами скачивание начнётся автоматически. Для скана сначала проверьте поля.</p>
-<a id="archive" href="./invoice-qr-extension.zip" download>Скачать расширение в ZIP</a>
-<small>Версия 1.0.0 · Для компьютера · Установка вручную</small>
+<a id="archive" href="./invoice-qr-extension.zip?v=101" download>Скачать расширение в ZIP</a>
+<small>Версия 1.0.1 · Для компьютера · Установка вручную</small>
 <ol>
 <li>Распакуйте ZIP и переместите папку «Invoice QR» в удобное место. После установки её нельзя перемещать или удалять.</li>
 <li>Выберите браузер и вставьте адрес в новую вкладку.
 <select id="targetBrowser" aria-label="Браузер"><option value="chrome://extensions/">Comet или Google Chrome</option><option value="browser://extensions/">Яндекс Браузер</option><option value="edge://extensions/">Microsoft Edge</option></select>
 <div class="bar address"><code id="address">chrome://extensions/</code><button class="link" id="copyAddress">Копировать</button></div></li>
 <li>Включите «Режим разработчика», нажмите «Загрузить распакованное расширение» и выберите папку с файлом <code>manifest.json</code>.</li>
-<li>Закрепите «Счёт QR» на панели расширений. Можно также нажать правой кнопкой на ссылку и выбрать «Добавить QR к счёту».</li>
+<li>Закрепите «Счёт QR» на панели расширений. Если значок не реагирует, нажмите Ctrl + Shift + Y (на Mac ⌘ + Shift + Y) или выберите «Открыть Счёт QR» правой кнопкой на значке.</li>
 </ol>
-<small>Используйте только доверенную сборку. Для обновления скачайте новый архив и замените файлы в папке расширения.</small>
+<small>Используйте только доверенную сборку. Для обновления скачайте новый архив и замените файлы в папке расширения. Затем нажмите «Перезагрузить» на карточке «Счёт QR».</small>
 </dialog><!--/web-->
 <script type="module" src="./main.js?v=extension1"></script></html>
